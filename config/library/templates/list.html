@@ -1,0 +1,24 @@
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<div class="container">
+    <h1>📚 Lista de Livros</h1>
+
+    <a href="/create/">+ Novo Livro</a>
+
+    <ul>
+        {% for book in books %}
+        <li class="{% if book.read %}read{% else %}pending{% endif %}">
+            <span>
+                {{ book.title }} - {{ book.author }}
+            </span>
+
+            <div>
+                <a href="/read/{{ book.id }}/">✔</a>
+                <a href="/delete/{{ book.id }}/">🗑</a>
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+</div>
