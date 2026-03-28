@@ -132,7 +132,7 @@ python manage.py runserver
 ## 👨‍💻 AUTORES ##
 
 SEVERINO NETO - 01821526
-Otávio Felipe - 01824140
+OTÁVIO FELIPE - 01824140
 
 ## 📄 LICENÇA ## 
 
